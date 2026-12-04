@@ -30,7 +30,7 @@ b{font-weight:900}
 .num:last-child{border-bottom:none}
 .big{font-family:'Noto Serif TC',serif;font-size:32pt;font-weight:900;line-height:1.1;white-space:nowrap;color:var(--navy)}
 .big small{font-size:15pt}
-.big.head{font-size:26pt}
+.big.head{font-size:24pt}
 .num .cap{font-size:11pt}
 .cap{font-size:12pt;line-height:1.4;color:var(--mute)}
 .bars{display:grid;grid-template-columns:22mm 1fr 12mm;align-items:center;gap:1.2mm 2mm;font-size:10.5pt;margin-top:1.5mm}
@@ -81,7 +81,7 @@ footer{margin:3mm 14mm 5mm;font-size:9pt;color:var(--mute);display:flex;justify-
 </div></div>
 
 <div class="col"><h2><i>參</i>數字</h2><div class="body" style="padding:0;gap:0">
-<div class="num"><div class="big head"><span class="r">21%</span> → <span class="g">10.4%</span></div><div class="cap">重考誤升等率：不合格 agent 在 200 件內被誤升等的比例</div>
+<div class="num"><div class="big head"><span class="r">21.1%</span> → <span class="g">10.4%</span></div><div class="cap">重考誤升等率：不合格 agent 在 200 件內被誤升等的比例</div>
 <div class="retake">單次檢定：<b class="r">75%</b> → <b class="g">5%</b><span class="nw">（對照較寬鬆的 5%/25% 門檻）</span></div></div>
 <div class="num"><div class="big">25 <small>件</small></div><div class="cap">惡化後平均 25 件抽查樣本內被抓到</div></div>
 <div class="num"><div class="big">54 <small>小時／月</small></div><div class="cap">第 130 件起，每月省下的人工覆核</div></div>
@@ -90,8 +90,8 @@ footer{margin:3mm 14mm 5mm;font-size:9pt;color:var(--mute);display:flex;justify-
 <div class="col trust"><h2><i>肆</i>三層把關</h2><div class="body">
 <p class="lead">agent 由統計考核，考核 agent 的 AI 評估員也要被考核，提供正確答案的行員也會被抽驗。</p>
 <div class="chk"><span>1</span><div><b>agent</b>：引擎累積錯誤統計（SPRT 升等／CUSUM 降級），升等需主管核准</div></div>
-<div class="chk"><span>2</span><div><b>AI 評估員</b>：埋點考題＋人工盲標（嚴重錯誤 4/4，κ=1.00，樣本 4 件）</div></div>
-<div class="chk"><span class="todo">3</span><div><b>行員</b>：混入已知有錯的陷阱信，漏抓的那段資料不計入升等<small class="note">（設計中）</small></div></div>
+<div class="chk"><span>2</span><div><b>AI 評估員</b>：埋點考題＋人工盲標（嚴重錯誤 4/4，樣本 4 件）</div></div>
+<div class="chk"><span class="todo">3</span><div><b>行員</b>：混入已知有錯的陷阱信，漏抓的那段資料不計入升等<small class="note">（下一步）</small></div></div>
 <p class="extra">所有升降級事件寫入 SHA-256 雜湊鏈（竄改偵測）；制度對照<span class="nw">金管會 AI 指引</span></p>
 </div></div>
 </main>
