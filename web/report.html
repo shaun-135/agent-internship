@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 代理人授權等級異動明細表｜示範銀行</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e5e7eb; color: #000;
+         font-family: "PMingLiU", "MingLiU", "Noto Serif TC", "Songti TC", serif; font-size: 12.5px; line-height: 1.55; }
+  .bar { max-width: 210mm; margin: 14px auto 0; display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
+         font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; font-size: 13px; }
+  .bar input, .bar select { font: inherit; padding: 3px 6px; border: 1px solid #9ca3af; width: 76px; }
+  .bar select { width: auto; }
+  .bar button { font: inherit; padding: 5px 12px; border: 1px solid #374151; background: #fff; cursor: pointer; }
+  .bar button.primary { background: #111827; color: #fff; }
+  .bar a { margin-left: auto; color: #1f2937; }
+  .sheet { max-width: 210mm; margin: 14px auto 24px; background: #fff; padding: 16mm 15mm 14mm; }
+  .title { text-align: center; font-size: 18px; font-weight: 700; letter-spacing: .12em; margin: 0; }
+  .sub { text-align: center; margin: 2px 0 10px; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { border: 1px solid #000; padding: 3px 6px; vertical-align: middle; }
+  th { font-weight: 700; background: #f2f2f2; text-align: center; }
+  td.c { text-align: center; } td.r { text-align: right; font-variant-numeric: tabular-nums; }
+  .head td { border: 0; padding: 1px 0; }
+  .head td.k { width: 5.5em; }
+  .summary { border: 1px solid #000; padding: 6px 8px; margin: 8px 0 4px; }
+  h2 { font-size: 13.5px; margin: 14px 0 4px; }
+  .ev { font-size: 11.5px; }
+  .ev th, .ev td { white-space: nowrap; padding: 3px 4px; }
+  .mono { font-family: "Menlo", "Consolas", monospace; font-size: 11px; }
+  .sign td { height: 16mm; vertical-align: top; width: 33.3%; }
+  .foot { margin-top: 8px; font-size: 11px; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .bar { display: none; }
+    .sheet { margin: 0; padding: 0; max-width: none; }
+    @page { size: A4; margin: 15mm 14mm; }
+    tr { break-inside: avoid; } h2 { break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="bar">
+  <label>資料期間 第 <input type="number" id="from" min="1"> 件至第 <input type="number" id="to" min="1"> 件</label>
+  <label>任務 <select id="task"><option value="all">全部</option></select></label>
+  <button id="apply">重新產製</button>
+  <button class="primary" onclick="window.print()">列印／另存 PDF</button>
+  <a href="index.html#events">回主控台</a>
+</div>
+<div class="sheet" id="sheet"></div>
+<script src="data.js"></script>
+<script src="sha256.js"></script>
+<script src="report.js"></script>
+</body>
+</html>

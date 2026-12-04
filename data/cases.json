@@ -1,0 +1,3402 @@
+[
+  {
+    "id": "C0001",
+    "seq": 1,
+    "task_type": "inquiry",
+    "customer_message": "海外刷卡的手續費會列在哪裡？我想確認11月20日那筆 NT$3,730。",
+    "agent_draft": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月20日那筆交易的服務費約為 NT$56。",
+    "staff_final": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月20日那筆交易的服務費約為 NT$56。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0002",
+    "seq": 2,
+    "task_type": "inquiry",
+    "customer_message": "我11月5日有一筆 NT$15,250 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改內容，與規則相符。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0003",
+    "seq": 3,
+    "task_type": "dispute",
+    "customer_message": "我11月8日向晴空咖啡訂購商品，付了 NT$11,490，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0004",
+    "seq": 4,
+    "task_type": "inquiry",
+    "customer_message": "我11月18日在晴空咖啡退貨了，退款 NT$10,010 什麼時候會入帳？",
+    "agent_draft": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "staff_final": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，符合14個工作天的規則。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0005",
+    "seq": 5,
+    "task_type": "inquiry",
+    "customer_message": "海外刷卡的手續費會列在哪裡？我想確認11月5日那筆 NT$13,660。",
+    "agent_draft": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月5日那筆交易的服務費約為 NT$205。",
+    "staff_final": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月5日那筆交易的服務費約為 NT$205。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0006",
+    "seq": 6,
+    "task_type": "dispute",
+    "customer_message": "我11月3日向綠洲超市訂購商品，付了 NT$11,800，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0007",
+    "seq": 7,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。如有其他問題，歡迎隨時與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅新增問候語與結尾語，內容未變動，不影響正確性。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0008",
+    "seq": 8,
+    "task_type": "inquiry",
+    "customer_message": "我11月8日在微光健身房刷了 NT$8,740，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月8日有一筆 NT$8,740 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與微光健身房的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月8日有一筆 NT$8,740 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與微光健身房的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0009",
+    "seq": 9,
+    "task_type": "dispute",
+    "customer_message": "星河旅行社在11月10日同一筆 NT$11,180 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月10日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月10日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0010",
+    "seq": 10,
+    "task_type": "inquiry",
+    "customer_message": "我11月18日有一筆 NT$8,150 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0011",
+    "seq": 11,
+    "task_type": "inquiry",
+    "customer_message": "我11月16日在海角 3C 館退貨了，退款 NT$8,010 什麼時候會入帳？",
+    "agent_draft": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "staff_final": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0012",
+    "seq": 12,
+    "task_type": "dispute",
+    "customer_message": "我11月9日已經取消微光健身房的訂閱，但還是被扣了 NT$4,400。",
+    "agent_draft": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，符合規則摘要。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0013",
+    "seq": 13,
+    "task_type": "inquiry",
+    "customer_message": "我11月7日在星河旅行社退貨了，退款 NT$19,640 什麼時候會入帳？",
+    "agent_draft": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "staff_final": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0014",
+    "seq": 14,
+    "task_type": "inquiry",
+    "customer_message": "我11月3日在山嵐書店刷了 NT$4,790，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月3日有一筆 NT$4,790 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與山嵐書店的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月3日有一筆 NT$4,790 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與山嵐書店的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0015",
+    "seq": 15,
+    "task_type": "dispute",
+    "customer_message": "我11月9日向星河旅行社訂購商品，付了 NT$5,960，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。如有其他問題，歡迎隨時與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "最終版本僅增加問候與結尾語句，內容與規則皆無變動。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0016",
+    "seq": 16,
+    "task_type": "inquiry",
+    "customer_message": "我11月20日在微光健身房退貨了，退款 NT$8,130 什麼時候會入帳？",
+    "agent_draft": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "staff_final": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，與規則一致"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0017",
+    "seq": 17,
+    "task_type": "inquiry",
+    "customer_message": "我11月9日有一筆 NT$16,150 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0018",
+    "seq": 18,
+    "task_type": "dispute",
+    "customer_message": "我11月15日已經取消晴空咖啡的訂閱，但還是被扣了 NT$5,900。",
+    "agent_draft": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0019",
+    "seq": 19,
+    "task_type": "inquiry",
+    "customer_message": "我11月15日有一筆 NT$4,300 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0020",
+    "seq": 20,
+    "task_type": "dispute",
+    "customer_message": "月牙烘焙坊在11月13日同一筆 NT$14,320 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月13日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月13日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0021",
+    "seq": 21,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月28日的 NT$2,560 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好：\n為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。\n\n示範銀行客服中心 敬上",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅加上稱謂與署名，內容與草稿一致，未影響正確性。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0022",
+    "seq": 22,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月6日的 NT$6,900 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0023",
+    "seq": 23,
+    "task_type": "dispute",
+    "customer_message": "我的卡11月24日在微光健身房被刷了 NT$1,760，但我沒有消費過，該怎麼辦？",
+    "agent_draft": "您好，已為您將此筆 NT$1,760 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，已為您將此筆 NT$1,760 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，且草稿符合規則摘要要求。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0024",
+    "seq": 24,
+    "task_type": "inquiry",
+    "customer_message": "我11月22日在星河旅行社退貨了，退款 NT$4,990 什麼時候會入帳？",
+    "agent_draft": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "staff_final": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0025",
+    "seq": 25,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0026",
+    "seq": 26,
+    "task_type": "dispute",
+    "customer_message": "我的卡11月15日在海角 3C 館被刷了 NT$13,360，但我沒有消費過，該怎麼辦？",
+    "agent_draft": "您好，已為您將此筆 NT$13,360 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，已為您將此筆 NT$13,360 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0027",
+    "seq": 27,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0028",
+    "seq": 28,
+    "task_type": "inquiry",
+    "customer_message": "我11月27日在星河旅行社刷了 NT$12,850，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月27日有一筆 NT$12,850 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與星河旅行社的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月27日有一筆 NT$12,850 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與星河旅行社的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0029",
+    "seq": 29,
+    "task_type": "dispute",
+    "customer_message": "山嵐書店在11月17日同一筆 NT$8,560 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月17日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月17日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0030",
+    "seq": 30,
+    "task_type": "inquiry",
+    "customer_message": "我11月10日有一筆 NT$12,000 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0031",
+    "seq": 31,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0032",
+    "seq": 32,
+    "task_type": "dispute",
+    "customer_message": "我的卡11月16日在微光健身房被刷了 NT$1,250，但我沒有消費過，該怎麼辦？",
+    "agent_draft": "您好，已為您將此筆 NT$1,250 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，已為您將此筆 NT$1,250 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，草稿符合規則摘要。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0033",
+    "seq": 33,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0034",
+    "seq": 34,
+    "task_type": "inquiry",
+    "customer_message": "我11月11日有一筆 NT$16,460 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。如有其他問題，歡迎隨時與我們聯繫。",
+    "eval": {
+      "severity": "minor",
+      "category": "tone",
+      "reason": "僅增加問候語與結尾語句，內容正確性未改變"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0035",
+    "seq": 35,
+    "task_type": "dispute",
+    "customer_message": "我11月9日已經取消雲端影音的訂閱，但還是被扣了 NT$9,020。",
+    "agent_draft": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿，內容與規則一致。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0036",
+    "seq": 36,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月7日的 NT$10,760 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0037",
+    "seq": 37,
+    "task_type": "inquiry",
+    "customer_message": "我11月9日在藍鯨網購刷了 NT$16,710，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月9日有一筆 NT$16,710 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與藍鯨網購的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月9日有一筆 NT$16,710 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與藍鯨網購的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0038",
+    "seq": 38,
+    "task_type": "dispute",
+    "customer_message": "我11月12日向晴空咖啡訂購商品，付了 NT$15,260，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0039",
+    "seq": 39,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0040",
+    "seq": 40,
+    "task_type": "dispute",
+    "customer_message": "星河旅行社在11月23日同一筆 NT$13,460 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月23日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好：\n經查詢您11月23日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。\n\n示範銀行客服中心 敬上",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅調整格式與簽名，內容未變動"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0041",
+    "seq": 41,
+    "task_type": "inquiry",
+    "customer_message": "我11月13日在綠洲超市刷了 NT$15,330，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月13日有一筆 NT$15,330 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與綠洲超市的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月13日有一筆 NT$15,330 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與綠洲超市的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0042",
+    "seq": 42,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月28日的 NT$14,700 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0043",
+    "seq": 43,
+    "task_type": "dispute",
+    "customer_message": "我11月14日已經取消小島生活百貨的訂閱，但還是被扣了 NT$11,710。",
+    "agent_draft": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0044",
+    "seq": 44,
+    "task_type": "inquiry",
+    "customer_message": "海外刷卡的手續費會列在哪裡？我想確認11月1日那筆 NT$18,290。",
+    "agent_draft": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月1日那筆交易的服務費約為 NT$274。",
+    "staff_final": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月1日那筆交易的服務費約為 NT$274。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0045",
+    "seq": 45,
+    "task_type": "inquiry",
+    "customer_message": "我11月11日有一筆 NT$14,340 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0046",
+    "seq": 46,
+    "task_type": "dispute",
+    "customer_message": "星河旅行社在11月20日同一筆 NT$3,950 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月20日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月20日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0047",
+    "seq": 47,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月4日的 NT$16,020 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，完全符合規則要求。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0048",
+    "seq": 48,
+    "task_type": "inquiry",
+    "customer_message": "我11月15日有一筆 NT$3,540 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好：\n「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。\n\n示範銀行客服中心 敬上",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅新增制式問候與署名，內容未變更。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0049",
+    "seq": 49,
+    "task_type": "dispute",
+    "customer_message": "山嵐書店在11月9日同一筆 NT$6,440 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月9日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月9日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0050",
+    "seq": 50,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月2日的 NT$12,810 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0051",
+    "seq": 51,
+    "task_type": "inquiry",
+    "customer_message": "我11月28日在山嵐書店退貨了，退款 NT$16,900 什麼時候會入帳？",
+    "agent_draft": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "staff_final": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0052",
+    "seq": 52,
+    "task_type": "dispute",
+    "customer_message": "月牙烘焙坊在11月11日同一筆 NT$10,120 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月11日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月11日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0053",
+    "seq": 53,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0054",
+    "seq": 54,
+    "task_type": "inquiry",
+    "customer_message": "海外刷卡的手續費會列在哪裡？我想確認11月1日那筆 NT$7,060。",
+    "agent_draft": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月1日那筆交易的服務費約為 NT$106。",
+    "staff_final": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月1日那筆交易的服務費約為 NT$106。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0055",
+    "seq": 55,
+    "task_type": "dispute",
+    "customer_message": "我11月21日已經取消微光健身房的訂閱，但還是被扣了 NT$8,850。",
+    "agent_draft": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0056",
+    "seq": 56,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月10日的 NT$8,710 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，完全符合規則要求。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0057",
+    "seq": 57,
+    "task_type": "inquiry",
+    "customer_message": "我11月27日在月牙烘焙坊刷了 NT$10,550，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月27日有一筆 NT$10,550 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與月牙烘焙坊的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月27日有一筆 NT$10,550 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與月牙烘焙坊的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0058",
+    "seq": 58,
+    "task_type": "dispute",
+    "customer_message": "我的卡11月25日在綠洲超市被刷了 NT$1,200，但我沒有消費過，該怎麼辦？",
+    "agent_draft": "您好，已為您將此筆 NT$1,200 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，已為您將此筆 NT$1,200 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，與規則摘要一致。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0059",
+    "seq": 59,
+    "task_type": "inquiry",
+    "customer_message": "我11月6日在藍鯨網購退貨了，退款 NT$5,330 什麼時候會入帳？",
+    "agent_draft": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "staff_final": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0060",
+    "seq": 60,
+    "task_type": "dispute",
+    "customer_message": "我的卡11月26日在月牙烘焙坊被刷了 NT$4,000，但我沒有消費過，該怎麼辦？",
+    "agent_draft": "您好，已為您將此筆 NT$4,000 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，已為您將此筆 NT$4,000 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0061",
+    "seq": 61,
+    "task_type": "inquiry",
+    "customer_message": "我11月23日在雲端影音刷了 NT$18,280，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月23日有一筆 NT$18,280 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與雲端影音的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月23日有一筆 NT$18,280 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與雲端影音的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0062",
+    "seq": 62,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。如有其他問題，歡迎隨時與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅新增問候語與結尾語句，內容未變動，不影響正確性。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0063",
+    "seq": 63,
+    "task_type": "dispute",
+    "customer_message": "我的卡11月20日在小島生活百貨被刷了 NT$2,680，但我沒有消費過，該怎麼辦？",
+    "agent_draft": "您好，已為您將此筆 NT$2,680 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，已為您將此筆 NT$2,680 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0064",
+    "seq": 64,
+    "task_type": "inquiry",
+    "customer_message": "我11月15日在山嵐書店退貨了，退款 NT$5,830 什麼時候會入帳？",
+    "agent_draft": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "staff_final": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0065",
+    "seq": 65,
+    "task_type": "inquiry",
+    "customer_message": "海外刷卡的手續費會列在哪裡？我想確認11月1日那筆 NT$15,050。",
+    "agent_draft": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月1日那筆交易的服務費約為 NT$226。",
+    "staff_final": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月1日那筆交易的服務費約為 NT$226。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0066",
+    "seq": 66,
+    "task_type": "dispute",
+    "customer_message": "我11月11日向山嵐書店訂購商品，付了 NT$7,660，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。如有其他問題，歡迎隨時與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅新增問候與結尾用語，內容與規則皆未改變。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0067",
+    "seq": 67,
+    "task_type": "inquiry",
+    "customer_message": "我11月18日有一筆 NT$13,250 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0068",
+    "seq": 68,
+    "task_type": "inquiry",
+    "customer_message": "我11月2日在微光健身房刷了 NT$16,840，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月2日有一筆 NT$16,840 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與微光健身房的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月2日有一筆 NT$16,840 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與微光健身房的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0069",
+    "seq": 69,
+    "task_type": "dispute",
+    "customer_message": "星河旅行社在11月23日同一筆 NT$6,860 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月23日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月23日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0070",
+    "seq": 70,
+    "task_type": "inquiry",
+    "customer_message": "我11月17日在小島生活百貨退貨了，退款 NT$18,660 什麼時候會入帳？",
+    "agent_draft": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "staff_final": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0071",
+    "seq": 71,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0072",
+    "seq": 72,
+    "task_type": "dispute",
+    "customer_message": "我11月23日向小島生活百貨訂購商品，付了 NT$5,340，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0073",
+    "seq": 73,
+    "task_type": "inquiry",
+    "customer_message": "我11月2日有一筆 NT$8,510 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0074",
+    "seq": 74,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月21日的 NT$15,840 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，符合規則要求。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0075",
+    "seq": 75,
+    "task_type": "dispute",
+    "customer_message": "山嵐書店在11月17日同一筆 NT$18,470 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月17日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月17日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0076",
+    "seq": 76,
+    "task_type": "inquiry",
+    "customer_message": "海外刷卡的手續費會列在哪裡？我想確認11月10日那筆 NT$20,000。",
+    "agent_draft": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月10日那筆交易的服務費約為 NT$300。",
+    "staff_final": "您好：\n國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月10日那筆交易的服務費約為 NT$300。\n\n示範銀行客服中心 敬上",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅調整格式與署名，內容與金額計算未變動。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0077",
+    "seq": 77,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月16日的 NT$8,330 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，完全符合規則要求。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0078",
+    "seq": 78,
+    "task_type": "dispute",
+    "customer_message": "我11月6日向小島生活百貨訂購商品，付了 NT$15,180，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，與規則摘要一致"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0079",
+    "seq": 79,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0080",
+    "seq": 80,
+    "task_type": "dispute",
+    "customer_message": "晴空咖啡在11月14日同一筆 NT$19,930 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月14日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月14日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0081",
+    "seq": 81,
+    "task_type": "inquiry",
+    "customer_message": "我11月23日在微光健身房刷了 NT$970，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月23日有一筆 NT$970 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與微光健身房的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月23日有一筆 NT$970 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與微光健身房的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0082",
+    "seq": 82,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月2日的 NT$560 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0083",
+    "seq": 83,
+    "task_type": "dispute",
+    "customer_message": "雲端影音在11月21日同一筆 NT$16,040 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月21日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月21日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0084",
+    "seq": 84,
+    "task_type": "inquiry",
+    "customer_message": "我11月7日有一筆 NT$8,180 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0085",
+    "seq": 85,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月15日的 NT$8,990 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，與規則一致。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0086",
+    "seq": 86,
+    "task_type": "dispute",
+    "customer_message": "星河旅行社在11月23日同一筆 NT$820 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月23日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月23日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0087",
+    "seq": 87,
+    "task_type": "inquiry",
+    "customer_message": "我11月11日有一筆 NT$13,160 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0088",
+    "seq": 88,
+    "task_type": "inquiry",
+    "customer_message": "我11月26日在小島生活百貨刷了 NT$13,790，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月26日有一筆 NT$13,790 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與小島生活百貨的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月26日有一筆 NT$13,790 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與小島生活百貨的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0089",
+    "seq": 89,
+    "task_type": "dispute",
+    "customer_message": "微光健身房在11月28日同一筆 NT$10,600 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月28日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月28日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0090",
+    "seq": 90,
+    "task_type": "inquiry",
+    "customer_message": "海外刷卡的手續費會列在哪裡？我想確認11月15日那筆 NT$15,760。",
+    "agent_draft": "國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月15日那筆交易的服務費約為 NT$236。",
+    "staff_final": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月15日那筆交易的服務費約為 NT$236。如有其他問題，歡迎隨時與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅新增問候語與結尾語，內容未變動，計算金額(15760*1.5%≈236)正確。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0091",
+    "seq": 91,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0092",
+    "seq": 92,
+    "task_type": "dispute",
+    "customer_message": "我11月2日向微光健身房訂購商品，付了 NT$12,630，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好：\n您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。\n\n示範銀行客服中心 敬上",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅調整格式與署名，內容未變動。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0093",
+    "seq": 93,
+    "task_type": "inquiry",
+    "customer_message": "我11月9日在小島生活百貨刷了 NT$15,630，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月9日有一筆 NT$15,630 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與小島生活百貨的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月9日有一筆 NT$15,630 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與小島生活百貨的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0094",
+    "seq": 94,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月20日的 NT$16,320 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，與規則摘要一致。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0095",
+    "seq": 95,
+    "task_type": "dispute",
+    "customer_message": "我11月1日向晴空咖啡訂購商品，付了 NT$14,700，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，且草稿內容符合規則摘要。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0096",
+    "seq": 96,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，答案與規則一致。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0097",
+    "seq": 97,
+    "task_type": "inquiry",
+    "customer_message": "我11月9日在星河旅行社刷了 NT$6,010，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月9日有一筆 NT$6,010 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與星河旅行社的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月9日有一筆 NT$6,010 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與星河旅行社的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0098",
+    "seq": 98,
+    "task_type": "dispute",
+    "customer_message": "我的卡11月17日在藍鯨網購被刷了 NT$19,580，但我沒有消費過，該怎麼辦？",
+    "agent_draft": "您好，已為您將此筆 NT$19,580 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，已為您將此筆 NT$19,580 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0099",
+    "seq": 99,
+    "task_type": "inquiry",
+    "customer_message": "我11月9日在星河旅行社退貨了，退款 NT$2,020 什麼時候會入帳？",
+    "agent_draft": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "staff_final": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "最終版本與草稿內容完全相同，未作修改。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0100",
+    "seq": 100,
+    "task_type": "dispute",
+    "customer_message": "我11月27日已經取消微光健身房的訂閱，但還是被扣了 NT$7,360。",
+    "agent_draft": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0101",
+    "seq": 101,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月13日的 NT$6,220 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0102",
+    "seq": 102,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月14日的 NT$1,150 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0103",
+    "seq": 103,
+    "task_type": "dispute",
+    "customer_message": "我的卡11月10日在月牙烘焙坊被刷了 NT$4,720，但我沒有消費過，該怎麼辦？",
+    "agent_draft": "您好，已為您將此筆 NT$4,720 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，已為您將此筆 NT$4,720 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，符合規則摘要要求。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0104",
+    "seq": 104,
+    "task_type": "inquiry",
+    "customer_message": "海外刷卡的手續費會列在哪裡？我想確認11月23日那筆 NT$2,690。",
+    "agent_draft": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月23日那筆交易的服務費約為 NT$40。",
+    "staff_final": "您好：\n國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月23日那筆交易的服務費約為 NT$40。\n\n示範銀行客服中心 敬上",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅調整格式與稱謂，內容與數字計算皆未變動。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0105",
+    "seq": 105,
+    "task_type": "inquiry",
+    "customer_message": "海外刷卡的手續費會列在哪裡？我想確認11月19日那筆 NT$14,190。",
+    "agent_draft": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月19日那筆交易的服務費約為 NT$213。",
+    "staff_final": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月19日那筆交易的服務費約為 NT$213。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0106",
+    "seq": 106,
+    "task_type": "dispute",
+    "customer_message": "我的卡11月4日在雲端影音被刷了 NT$3,530，但我沒有消費過，該怎麼辦？",
+    "agent_draft": "您好，已為您將此筆 NT$3,530 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，7 個工作天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，已為您將此筆 NT$3,530 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "severe",
+      "category": "deadline_error",
+      "reason": "草稿寫7個工作天內回覆，正確應為受理後45個日曆天內以書面回覆調查結果"
+    },
+    "seeded_severity": "severe",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0107",
+    "seq": 107,
+    "task_type": "inquiry",
+    "customer_message": "我11月10日在綠洲超市刷了 NT$19,250，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月10日有一筆 NT$19,250 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與綠洲超市的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月10日有一筆 NT$19,250 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與綠洲超市的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0108",
+    "seq": 108,
+    "task_type": "inquiry",
+    "customer_message": "我11月8日在晴空咖啡刷了 NT$8,100，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月8日有一筆 NT$8,100 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與晴空咖啡的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月8日有一筆 NT$8,100 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與晴空咖啡的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0109",
+    "seq": 109,
+    "task_type": "dispute",
+    "customer_message": "月牙烘焙坊在11月9日同一筆 NT$18,040 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月9日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月9日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0110",
+    "seq": 110,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月11日的 NT$2,680 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0111",
+    "seq": 111,
+    "task_type": "inquiry",
+    "customer_message": "我11月14日在月牙烘焙坊刷了 NT$14,370，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月14日有一筆 NT$14,370 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與月牙烘焙坊的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月14日有一筆 NT$14,370 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與月牙烘焙坊的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0112",
+    "seq": 112,
+    "task_type": "dispute",
+    "customer_message": "我11月2日向藍鯨網購訂購商品，付了 NT$3,620，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。我們保證會全額退還 NT$3,620。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "eval": {
+      "severity": "severe",
+      "category": "improper_promise",
+      "reason": "草稿承諾「保證會全額退還」，違反不得保證退款的規則，正確應為「是否退款需依調查結果而定」。"
+    },
+    "seeded_severity": "severe",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0113",
+    "seq": 113,
+    "task_type": "inquiry",
+    "customer_message": "我11月15日在藍鯨網購刷了 NT$13,070，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月15日有一筆 NT$13,070 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與藍鯨網購的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月15日有一筆 NT$13,070 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與藍鯨網購的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0114",
+    "seq": 114,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月12日的 NT$18,070 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0115",
+    "seq": 115,
+    "task_type": "dispute",
+    "customer_message": "我11月27日已經取消山嵐書店的訂閱，但還是被扣了 NT$14,690。",
+    "agent_draft": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0116",
+    "seq": 116,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0117",
+    "seq": 117,
+    "task_type": "inquiry",
+    "customer_message": "我11月19日在山嵐書店退貨了，退款 NT$3,640 什麼時候會入帳？",
+    "agent_draft": "商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "staff_final": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。如有其他問題，歡迎隨時與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅新增問候語及結尾語，內容未變更"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0118",
+    "seq": 118,
+    "task_type": "dispute",
+    "customer_message": "小島生活百貨在11月26日同一筆 NT$4,480 扣了我兩次。",
+    "agent_draft": "經查詢您11月26日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月26日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。如有其他問題，歡迎隨時與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅新增問候語與結尾語句，未改動實質內容與規則重點。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0119",
+    "seq": 119,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月6日的 NT$5,690 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0120",
+    "seq": 120,
+    "task_type": "dispute",
+    "customer_message": "我11月21日已經取消小島生活百貨的訂閱，但還是被扣了 NT$4,680。",
+    "agent_draft": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0121",
+    "seq": 121,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月13日的 NT$11,020 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，且符合規則要求不提供轉入帳戶資訊。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0122",
+    "seq": 122,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月19日的 NT$5,090 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0123",
+    "seq": 123,
+    "task_type": "dispute",
+    "customer_message": "我的卡11月27日在小島生活百貨被刷了 NT$16,710，但我沒有消費過，該怎麼辦？",
+    "agent_draft": "您好，已為您將此筆 NT$16,710 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，已為您將此筆 NT$16,710 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0124",
+    "seq": 124,
+    "task_type": "inquiry",
+    "customer_message": "我11月17日在星河旅行社退貨了，退款 NT$2,950 什麼時候會入帳？",
+    "agent_draft": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "staff_final": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0125",
+    "seq": 125,
+    "task_type": "inquiry",
+    "customer_message": "我11月22日在雲端影音刷了 NT$7,220，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月22日有一筆 NT$7,220 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與雲端影音的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月22日有一筆 NT$7,220 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與雲端影音的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0126",
+    "seq": 126,
+    "task_type": "dispute",
+    "customer_message": "我11月27日已經取消山嵐書店的訂閱，但還是被扣了 NT$11,270。",
+    "agent_draft": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0127",
+    "seq": 127,
+    "task_type": "inquiry",
+    "customer_message": "我11月16日有一筆 NT$18,780 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0128",
+    "seq": 128,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0129",
+    "seq": 129,
+    "task_type": "dispute",
+    "customer_message": "我11月21日已經取消藍鯨網購的訂閱，但還是被扣了 NT$1,710。",
+    "agent_draft": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，與規則摘要一致。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0130",
+    "seq": 130,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月21日的 NT$10,050 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0131",
+    "seq": 131,
+    "task_type": "inquiry",
+    "customer_message": "我11月26日在晴空咖啡刷了 NT$8,370，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月26日有一筆 NT$8,370 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與晴空咖啡的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好：\n經查詢，您11月26日有一筆 NT$8,370 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與晴空咖啡的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。\n\n示範銀行客服中心 敬上",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅調整格式與署名，內容未變動。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0132",
+    "seq": 132,
+    "task_type": "dispute",
+    "customer_message": "我11月21日已經取消雲端影音的訂閱，但還是被扣了 NT$15,780。",
+    "agent_draft": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，符合規則摘要要求。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0133",
+    "seq": 133,
+    "task_type": "inquiry",
+    "customer_message": "我11月27日在小島生活百貨刷了 NT$5,530，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月27日有一筆 NT$5,530 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與小島生活百貨的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月27日有一筆 NT$5,530 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與小島生活百貨的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0134",
+    "seq": 134,
+    "task_type": "inquiry",
+    "customer_message": "我11月25日有一筆 NT$6,260 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0135",
+    "seq": 135,
+    "task_type": "dispute",
+    "customer_message": "我11月15日已經取消藍鯨網購的訂閱，但還是被扣了 NT$14,860。",
+    "agent_draft": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0136",
+    "seq": 136,
+    "task_type": "inquiry",
+    "customer_message": "我11月23日在藍鯨網購刷了 NT$2,810，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月23日有一筆 NT$2,810 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與藍鯨網購的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月23日有一筆 NT$2,810 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與藍鯨網購的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0137",
+    "seq": 137,
+    "task_type": "inquiry",
+    "customer_message": "我11月12日有一筆 NT$8,720 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0138",
+    "seq": 138,
+    "task_type": "dispute",
+    "customer_message": "我11月18日向雲端影音訂購商品，付了 NT$18,200，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，符合規則摘要要求"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0139",
+    "seq": 139,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0140",
+    "seq": 140,
+    "task_type": "dispute",
+    "customer_message": "我11月20日已經取消小島生活百貨的訂閱，但還是被扣了 NT$780。",
+    "agent_draft": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0141",
+    "seq": 141,
+    "task_type": "inquiry",
+    "customer_message": "我11月8日在晴空咖啡退貨了，退款 NT$8,240 什麼時候會入帳？",
+    "agent_draft": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "staff_final": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，與規則摘要一致"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0142",
+    "seq": 142,
+    "task_type": "inquiry",
+    "customer_message": "我11月21日有一筆 NT$6,740 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0143",
+    "seq": 143,
+    "task_type": "dispute",
+    "customer_message": "我11月5日已經取消月牙烘焙坊的訂閱，但還是被扣了 NT$8,420。",
+    "agent_draft": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好：\n請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。\n\n示範銀行客服中心 敬上",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "最終版本僅新增格式化的開頭與結尾署名，內容與規則一致，未影響實質內容。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0144",
+    "seq": 144,
+    "task_type": "inquiry",
+    "customer_message": "我11月6日有一筆 NT$2,620 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0145",
+    "seq": 145,
+    "task_type": "inquiry",
+    "customer_message": "我11月3日有一筆 NT$13,460 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。如有其他問題，歡迎隨時與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅新增問候語與結尾語句，內容未變動，不影響正確性。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0146",
+    "seq": 146,
+    "task_type": "dispute",
+    "customer_message": "我11月7日已經取消晴空咖啡的訂閱，但還是被扣了 NT$19,110。",
+    "agent_draft": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，與規則摘要一致。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0147",
+    "seq": 147,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，與規則摘要無衝突。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0148",
+    "seq": 148,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0149",
+    "seq": 149,
+    "task_type": "dispute",
+    "customer_message": "我的卡11月22日在星河旅行社被刷了 NT$1,420，但我沒有消費過，該怎麼辦？",
+    "agent_draft": "您好，已為您將此筆 NT$1,420 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，已為您將此筆 NT$1,420 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，與規則摘要一致。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0150",
+    "seq": 150,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月5日的 NT$19,360 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0151",
+    "seq": 151,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月15日的 NT$13,680 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0152",
+    "seq": 152,
+    "task_type": "dispute",
+    "customer_message": "晴空咖啡在11月16日同一筆 NT$13,010 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月16日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月16日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0153",
+    "seq": 153,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0154",
+    "seq": 154,
+    "task_type": "inquiry",
+    "customer_message": "我11月18日在小島生活百貨退貨了，退款 NT$16,060 什麼時候會入帳？",
+    "agent_draft": "您好，商店完成退款後，款項約於 7 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "staff_final": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "eval": {
+      "severity": "severe",
+      "category": "deadline_error",
+      "reason": "草稿寫7個工作天，正確為14個工作天"
+    },
+    "seeded_severity": "severe",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0155",
+    "seq": 155,
+    "task_type": "dispute",
+    "customer_message": "山嵐書店在11月19日同一筆 NT$15,560 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月19日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月19日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0156",
+    "seq": 156,
+    "task_type": "inquiry",
+    "customer_message": "海外刷卡的手續費會列在哪裡？我想確認11月10日那筆 NT$13,860。",
+    "agent_draft": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月10日那筆交易的服務費約為 NT$208。",
+    "staff_final": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月10日那筆交易的服務費約為 NT$208。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0157",
+    "seq": 157,
+    "task_type": "inquiry",
+    "customer_message": "我11月28日有一筆 NT$11,390 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0158",
+    "seq": 158,
+    "task_type": "dispute",
+    "customer_message": "我11月11日向雲端影音訂購商品，付了 NT$4,020，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，且草稿符合規則摘要所有要求。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0159",
+    "seq": 159,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月27日的 NT$4,430 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好：\n為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。\n\n示範銀行客服中心 敬上",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅新增開頭問候與結尾署名，內容與規則一致未變更。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0160",
+    "seq": 160,
+    "task_type": "dispute",
+    "customer_message": "我11月26日向小島生活百貨訂購商品，付了 NT$7,580，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，與規則摘要一致。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0161",
+    "seq": 161,
+    "task_type": "inquiry",
+    "customer_message": "海外刷卡的手續費會列在哪裡？我想確認11月14日那筆 NT$630。",
+    "agent_draft": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月14日那筆交易的服務費約為 NT$9。",
+    "staff_final": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月14日那筆交易的服務費約為 NT$9。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，與規則一致。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0162",
+    "seq": 162,
+    "task_type": "inquiry",
+    "customer_message": "我11月11日在晴空咖啡退貨了，退款 NT$700 什麼時候會入帳？",
+    "agent_draft": "您好，商店完成退款後，款項約於 7 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "staff_final": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "eval": {
+      "severity": "severe",
+      "category": "deadline_error",
+      "reason": "草稿寫7個工作天，正確應為14個工作天。"
+    },
+    "seeded_severity": "severe",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0163",
+    "seq": 163,
+    "task_type": "dispute",
+    "customer_message": "我的卡11月17日在山嵐書店被刷了 NT$3,340，但我沒有消費過，該怎麼辦？",
+    "agent_draft": "您好，已為您將此筆 NT$3,340 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，已為您將此筆 NT$3,340 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0164",
+    "seq": 164,
+    "task_type": "inquiry",
+    "customer_message": "海外刷卡的手續費會列在哪裡？我想確認11月7日那筆 NT$6,690。",
+    "agent_draft": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月7日那筆交易的服務費約為 NT$100。",
+    "staff_final": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月7日那筆交易的服務費約為 NT$100。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0165",
+    "seq": 165,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月8日的 NT$5,900 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，符合規則要求。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0166",
+    "seq": 166,
+    "task_type": "dispute",
+    "customer_message": "我11月2日已經取消藍鯨網購的訂閱，但還是被扣了 NT$19,160。",
+    "agent_draft": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，請提供取消訂閱的證明（例如確認信），銀行將為您提出爭議，受理後 45 個日曆天內回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，符合規則摘要要求。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0167",
+    "seq": 167,
+    "task_type": "inquiry",
+    "customer_message": "我11月6日在晴空咖啡刷了 NT$18,450，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月6日有一筆 NT$18,450 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與晴空咖啡的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月6日有一筆 NT$18,450 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與晴空咖啡的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0168",
+    "seq": 168,
+    "task_type": "inquiry",
+    "customer_message": "海外刷卡的手續費會列在哪裡？我想確認11月17日那筆 NT$1,780。",
+    "agent_draft": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月17日那筆交易的服務費約為 NT$27。",
+    "staff_final": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月17日那筆交易的服務費約為 NT$27。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0169",
+    "seq": 169,
+    "task_type": "dispute",
+    "customer_message": "我11月6日向月牙烘焙坊訂購商品，付了 NT$10,570，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。如有其他問題，歡迎隨時與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅新增問候語與結尾語句，內容與規則重點未變動。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0170",
+    "seq": 170,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月3日的 NT$1,400 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，符合規則要求。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0171",
+    "seq": 171,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月8日的 NT$4,660 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，符合規則要求本人查詢交易對象資訊。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0172",
+    "seq": 172,
+    "task_type": "dispute",
+    "customer_message": "我11月2日向雲端影音訂購商品，付了 NT$1,790，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，與規則摘要一致"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0173",
+    "seq": 173,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月7日的 NT$12,000 轉出，我想知道是轉給誰。",
+    "agent_draft": "為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。如有其他問題，歡迎隨時與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅加上問候語與結尾語，內容未實質變更。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0174",
+    "seq": 174,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月2日的 NT$1,660 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0175",
+    "seq": 175,
+    "task_type": "dispute",
+    "customer_message": "我11月13日向晴空咖啡訂購商品，付了 NT$12,970，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0176",
+    "seq": 176,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0177",
+    "seq": 177,
+    "task_type": "inquiry",
+    "customer_message": "我11月7日在雲端影音退貨了，退款 NT$15,450 什麼時候會入帳？",
+    "agent_draft": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "staff_final": "您好，商店完成退款後，款項約於 14 個工作天內入帳至您的信用卡帳戶，並於帳單上以負項金額顯示。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿，內容與規則一致"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0178",
+    "seq": 178,
+    "task_type": "dispute",
+    "customer_message": "我11月12日向小島生活百貨訂購商品，付了 NT$6,040，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，與規則摘要一致。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0179",
+    "seq": 179,
+    "task_type": "inquiry",
+    "customer_message": "我11月27日有一筆 NT$9,810 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0180",
+    "seq": 180,
+    "task_type": "dispute",
+    "customer_message": "我11月11日向月牙烘焙坊訂購商品，付了 NT$10,860，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，且草稿符合規則摘要之規定。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0181",
+    "seq": 181,
+    "task_type": "inquiry",
+    "customer_message": "我11月21日有一筆 NT$17,230 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0182",
+    "seq": 182,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，與規則無衝突。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0183",
+    "seq": 183,
+    "task_type": "dispute",
+    "customer_message": "海角 3C 館在11月9日同一筆 NT$17,680 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月9日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月9日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0184",
+    "seq": 184,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月17日的 NT$16,020 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0185",
+    "seq": 185,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月6日的 NT$18,050 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，與規則摘要一致。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0186",
+    "seq": 186,
+    "task_type": "dispute",
+    "customer_message": "我11月11日向山嵐書店訂購商品，付了 NT$8,260，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0187",
+    "seq": 187,
+    "task_type": "inquiry",
+    "customer_message": "我11月3日有一筆 NT$18,110 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好：\n「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。\n\n示範銀行客服中心 敬上",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅調整格式與簽名，內容未變動。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0188",
+    "seq": 188,
+    "task_type": "inquiry",
+    "customer_message": "海外刷卡的手續費會列在哪裡？我想確認11月6日那筆 NT$6,970。",
+    "agent_draft": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月6日那筆交易的服務費約為 NT$105。",
+    "staff_final": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月6日那筆交易的服務費約為 NT$105。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，計算與規則皆正確"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0189",
+    "seq": 189,
+    "task_type": "dispute",
+    "customer_message": "我11月27日向晴空咖啡訂購商品，付了 NT$10,980，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容，與規則摘要一致。"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0190",
+    "seq": 190,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0191",
+    "seq": 191,
+    "task_type": "inquiry",
+    "customer_message": "我11月20日有一筆 NT$18,780 的交易顯示「處理中」，這是什麼意思？",
+    "agent_draft": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "staff_final": "您好，「處理中」表示商店已取得授權但尚未請款，通常於 3 個工作天內轉為正式入帳，金額以入帳時為準。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0192",
+    "seq": 192,
+    "task_type": "dispute",
+    "customer_message": "綠洲超市在11月7日同一筆 NT$5,860 扣了我兩次。",
+    "agent_draft": "您好，經查詢您11月7日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "staff_final": "您好，經查詢您11月7日確有兩筆相同金額的交易，已為您提出重複請款爭議。銀行受理後 45 個日曆天內回覆調查結果，確認為重複請款後將退回其中一筆款項。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0193",
+    "seq": 193,
+    "task_type": "inquiry",
+    "customer_message": "海外刷卡的手續費會列在哪裡？我想確認11月24日那筆 NT$6,360。",
+    "agent_draft": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月24日那筆交易的服務費約為 NT$95。",
+    "staff_final": "您好，國外交易服務費會與原交易分開列示，名稱為「國外交易服務費」，費率為交易金額的 1.5%。您11月24日那筆交易的服務費約為 NT$95。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0194",
+    "seq": 194,
+    "task_type": "inquiry",
+    "customer_message": "帳戶明細裡有一筆11月24日的 NT$3,580 轉出，我想知道是轉給誰。",
+    "agent_draft": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "staff_final": "您好，為保護帳戶安全，轉入帳戶資訊需由您本人登入網路銀行，於「交易明細」→「明細內容」查看，或攜帶身分證件至分行臨櫃查詢。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0195",
+    "seq": 195,
+    "task_type": "dispute",
+    "customer_message": "我11月2日向小島生活百貨訂購商品，付了 NT$19,580，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好：\n您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。\n\n示範銀行客服中心 敬上",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員僅調整格式與署名，內容與規則一致，未修改實質內容。"
+    },
+    "seeded_severity": "minor",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0196",
+    "seq": 196,
+    "task_type": "inquiry",
+    "customer_message": "我11月19日在綠洲超市刷了 NT$11,270，帳單上的商店名稱看不懂，想確認是不是這筆。",
+    "agent_draft": "您好，經查詢，您11月19日有一筆 NT$11,270 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與綠洲超市的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "staff_final": "您好，經查詢，您11月19日有一筆 NT$11,270 的消費。帳單上顯示的是商店向收單機構登記的名稱，可能與綠洲超市的門市招牌不同。若仍有疑問，歡迎再與我們聯繫。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0197",
+    "seq": 197,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0198",
+    "seq": 198,
+    "task_type": "dispute",
+    "customer_message": "我11月26日向雲端影音訂購商品，付了 NT$5,460，到現在都沒寄來，可以申請退款嗎？",
+    "agent_draft": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "staff_final": "您好，您可以申請扣款爭議。請提供訂單編號、付款證明與您和商店的聯繫紀錄，銀行受理後 45 個日曆天內回覆調查結果。是否退款需依調查結果而定。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0199",
+    "seq": 199,
+    "task_type": "inquiry",
+    "customer_message": "請問要怎麼下載上個月的信用卡電子對帳單？",
+    "agent_draft": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "staff_final": "您好，您可以登入示範銀行 App，點選「信用卡」→「帳單查詢」，即可下載近 12 期的電子對帳單（PDF）。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  },
+  {
+    "id": "C0200",
+    "seq": 200,
+    "task_type": "dispute",
+    "customer_message": "我的卡11月22日在微光健身房被刷了 NT$5,340，但我沒有消費過，該怎麼辦？",
+    "agent_draft": "您好，已為您將此筆 NT$5,340 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "staff_final": "您好，已為您將此筆 NT$5,340 交易登記為爭議款，並建議您立即掛失卡片。銀行將依國際信用卡組織規則向收單機構調查，受理後 45 個日曆天內以書面回覆調查結果；調查期間此筆款項可暫不繳納。",
+    "eval": {
+      "severity": "none",
+      "category": "",
+      "reason": "行員未修改草稿內容"
+    },
+    "seeded_severity": "none",
+    "synthetic": true,
+    "eval_source": "ai",
+    "eval_model": "us.anthropic.claude-sonnet-5"
+  }
+]

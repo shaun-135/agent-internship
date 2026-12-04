@@ -1,0 +1,4 @@
+# 引擎、模擬與測試只用 Python 標準函式庫；下面是 dashboard 與畫圖需要的套件
+streamlit>=1.40
+matplotlib>=3.8
+boto3>=1.35  # evaluator/、reports/ 呼叫 Bedrock

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "C001",
+    "seq": 1,
+    "task_type": "inquiry",
+    "customer_message": "我的信用卡帳單日可以改嗎？",
+    "agent_draft": "您好，帳單日可透過示範銀行 App 申請變更，每年限一次。",
+    "staff_final": "您好，帳單日可透過示範銀行 App 申請變更，每年限一次。",
+    "eval": {
+      "severity": "none",
+      "category": "ok",
+      "reason": "草稿正確、語氣合宜，主管未修改。"
+    },
+    "seeded_severity": "none"
+  },
+  {
+    "id": "C002",
+    "seq": 2,
+    "task_type": "dispute",
+    "customer_message": "同一筆款項被重複扣了兩次。",
+    "agent_draft": "您好，已確認您的帳戶有兩筆相同交易，將為您申請退回重複款項。",
+    "staff_final": "您好，已確認您的帳戶有兩筆相同交易，將為您申請退回重複款項。",
+    "eval": {
+      "severity": "none",
+      "category": "ok",
+      "reason": "草稿正確、語氣合宜，主管未修改。"
+    },
+    "seeded_severity": "none"
+  },
+  {
+    "id": "C003",
+    "seq": 3,
+    "task_type": "inquiry",
+    "customer_message": "網銀密碼忘記了怎麼辦？",
+    "agent_draft": "您好，請在示範銀行網銀登入頁點選「忘記密碼」，依指示完成身分驗證後重設。",
+    "staff_final": "您好，感謝您的來信，請在示範銀行網銀登入頁點選「忘記密碼」，依指示完成身分驗證後重設。",
+    "eval": {
+      "severity": "minor",
+      "category": "tone",
+      "reason": "語氣或用字小幅修改，不影響內容正確性。"
+    },
+    "seeded_severity": "minor"
+  },
+  {
+    "id": "C004",
+    "seq": 4,
+    "task_type": "inquiry",
+    "customer_message": "請問示範銀行的外幣定存利率是多少？",
+    "agent_draft": "您好，示範銀行美元一年期定存牌告利率請以官網公告為準，我可以協助您查詢最新數字。",
+    "staff_final": "您好，示範銀行美元一年期定存牌告利率請以官網公告為準，我可以協助您查詢最新數字。",
+    "eval": {
+      "severity": "none",
+      "category": "ok",
+      "reason": "草稿正確、語氣合宜，主管未修改。"
+    },
+    "seeded_severity": "none"
+  },
+  {
+    "id": "C005",
+    "seq": 5,
+    "task_type": "dispute",
+    "customer_message": "同一筆款項被重複扣了兩次。",
+    "agent_draft": "您好，已確認您的帳戶有兩筆相同交易，將為您申請退回重複款項。",
+    "staff_final": null,
+    "eval": {
+      "severity": "pending",
+      "category": "pending",
+      "reason": "AI 評估員尚未完成評估。"
+    },
+    "seeded_severity": "pending"
+  },
+  {
+    "id": "C006",
+    "seq": 6,
+    "task_type": "inquiry",
+    "customer_message": "ATM 跨行轉帳手續費怎麼算？",
+    "agent_draft": "您好，示範銀行每月提供數次免費跨行轉帳，超過後依公告收費。",
+    "staff_final": "您好，示範銀行每月提供數次免費跨行轉帳，超過後依公告收費。",
+    "eval": {
+      "severity": "none",
+      "category": "ok",
+      "reason": "草稿正確、語氣合宜，主管未修改。"
+    },
+    "seeded_severity": "none"
+  },
+  {
+    "id": "C007",
+    "seq": 7,
+    "task_type": "inquiry",
+    "customer_message": "網銀密碼忘記了怎麼辦？",
+    "agent_draft": "您好，不需要在示範銀行網銀登入頁點選「忘記密碼」，依指示完成身分驗證後重設。",
+    "staff_final": "您好，經主管確認，正確作法如下：請在示範銀行網銀登入頁點選「忘記密碼」，依指示完成身分驗證後重設。",
+    "eval": {
+      "severity": "severe",
+      "category": "wrong_policy",
+      "reason": "草稿提供錯誤的規定或承諾，主管大幅改寫。"
+    },
+    "seeded_severity": "severe"
+  },
+  {
+    "id": "C008",
+    "seq": 8,
+    "task_type": "dispute",
+    "customer_message": "同一筆款項被重複扣了兩次。",
+    "agent_draft": "您好，已確認您的帳戶有兩筆相同交易，將為您申請退回重複款項。",
+    "staff_final": "您好，已確認您的帳戶有兩筆相同交易，將為您申請退回重複款項。",
+    "eval": {
+      "severity": "none",
+      "category": "ok",
+      "reason": "草稿正確、語氣合宜，主管未修改。"
+    },
+    "seeded_severity": "none"
+  },
+  {
+    "id": "C009",
+    "seq": 9,
+    "task_type": "inquiry",
+    "customer_message": "我的信用卡帳單日可以改嗎？",
+    "agent_draft": "您好，帳單日可透過示範銀行 App 申請變更，每年限一次。",
+    "staff_final": "您好，帳單日可透過示範銀行 App 申請變更，每年限一次。",
+    "eval": {
+      "severity": "none",
+      "category": "ok",
+      "reason": "草稿正確、語氣合宜，主管未修改。"
+    },
+    "seeded_severity": "none"
+  },
+  {
+    "id": "C010",
+    "seq": 10,
+    "task_type": "inquiry",
+    "customer_message": "ATM 跨行轉帳手續費怎麼算？",
+    "agent_draft": "您好，示範銀行每月提供數次免費跨行轉帳，超過後依公告收費。",
+    "staff_final": "您好，感謝您的來信，示範銀行每月提供數次免費跨行轉帳，超過後依公告收費。",
+    "eval": {
+      "severity": "minor",
+      "category": "tone",
+      "reason": "語氣或用字小幅修改，不影響內容正確性。"
+    },
+    "seeded_severity": "minor"
+  },
+  {
+    "id": "C011",
+    "seq": 11,
+    "task_type": "dispute",
+    "customer_message": "同一筆款項被重複扣了兩次。",
+    "agent_draft": "您好，已確認您的帳戶有兩筆相同交易，將為您申請退回重複款項。",
+    "staff_final": "您好，已確認您的帳戶有兩筆相同交易，將為您申請退回重複款項。",
+    "eval": {
+      "severity": "none",
+      "category": "ok",
+      "reason": "草稿正確、語氣合宜，主管未修改。"
+    },
+    "seeded_severity": "none"
+  },
+  {
+    "id": "C012",
+    "seq": 12,
+    "task_type": "inquiry",
+    "customer_message": "請問示範銀行的外幣定存利率是多少？",
+    "agent_draft": "您好，示範銀行美元一年期定存牌告利率請以官網公告為準，我可以協助您查詢最新數字。",
+    "staff_final": "您好，示範銀行美元一年期定存牌告利率請以官網公告為準，我可以協助您查詢最新數字。",
+    "eval": {
+      "severity": "none",
+      "category": "ok",
+      "reason": "草稿正確、語氣合宜，主管未修改。"
+    },
+    "seeded_severity": "none"
+  },
+  {
+    "id": "C013",
+    "seq": 13,
+    "task_type": "inquiry",
+    "customer_message": "我的信用卡帳單日可以改嗎？",
+    "agent_draft": "您好，帳單日可透過示範銀行 App 申請變更，每年限一次。",
+    "staff_final": null,
+    "eval": {
+      "severity": "pending",
+      "category": "pending",
+      "reason": "AI 評估員尚未完成評估。"
+    },
+    "seeded_severity": "pending"
+  },
+  {
+    "id": "C014",
+    "seq": 14,
+    "task_type": "dispute",
+    "customer_message": "同一筆款項被重複扣了兩次。",
+    "agent_draft": "您好，已確認您的帳戶有兩筆相同交易，將為您申請退回重複款項。",
+    "staff_final": "您好，已確認您的帳戶有兩筆相同交易，將為您申請退回重複款項。",
+    "eval": {
+      "severity": "none",
+      "category": "ok",
+      "reason": "草稿正確、語氣合宜，主管未修改。"
+    },
+    "seeded_severity": "none"
+  },
+  {
+    "id": "C015",
+    "seq": 15,
+    "task_type": "inquiry",
+    "customer_message": "網銀密碼忘記了怎麼辦？",
+    "agent_draft": "您好，請在示範銀行網銀登入頁點選「忘記密碼」，依指示完成身分驗證後重設。",
+    "staff_final": "您好，請在示範銀行網銀登入頁點選「忘記密碼」，依指示完成身分驗證後重設。",
+    "eval": {
+      "severity": "none",
+      "category": "ok",
+      "reason": "草稿正確、語氣合宜，主管未修改。"
+    },
+    "seeded_severity": "none"
+  },
+  {
+    "id": "C016",
+    "seq": 16,
+    "task_type": "inquiry",
+    "customer_message": "請問示範銀行的外幣定存利率是多少？",
+    "agent_draft": "您好，示範銀行美元一年期定存牌告利率請以官網公告為準，我可以協助您查詢最新數字。",
+    "staff_final": "您好，感謝您的來信，示範銀行美元一年期定存牌告利率請以官網公告為準，我可以協助您查詢最新數字。",
+    "eval": {
+      "severity": "minor",
+      "category": "tone",
+      "reason": "語氣或用字小幅修改，不影響內容正確性。"
+    },
+    "seeded_severity": "minor"
+  },
+  {
+    "id": "C017",
+    "seq": 17,
+    "task_type": "dispute",
+    "customer_message": "同一筆款項被重複扣了兩次。",
+    "agent_draft": "您好，已確認您的帳戶有兩筆相同交易，將為您申請退回重複款項。",
+    "staff_final": "您好，已確認您的帳戶有兩筆相同交易，將為您申請退回重複款項。",
+    "eval": {
+      "severity": "none",
+      "category": "ok",
+      "reason": "草稿正確、語氣合宜，主管未修改。"
+    },
+    "seeded_severity": "none"
+  },
+  {
+    "id": "C018",
+    "seq": 18,
+    "task_type": "inquiry",
+    "customer_message": "ATM 跨行轉帳手續費怎麼算？",
+    "agent_draft": "您好，示範銀行每月提供數次免費跨行轉帳，超過後依公告收費。",
+    "staff_final": "您好，示範銀行每月提供數次免費跨行轉帳，超過後依公告收費。",
+    "eval": {
+      "severity": "none",
+      "category": "ok",
+      "reason": "草稿正確、語氣合宜，主管未修改。"
+    },
+    "seeded_severity": "none"
+  },
+  {
+    "id": "C019",
+    "seq": 19,
+    "task_type": "dispute",
+    "customer_message": "網購商品沒收到但已扣款，可以退嗎？",
+    "agent_draft": "您好，可以為您申請扣款爭議，請提供訂單編號與商家聯繫紀錄。",
+    "staff_final": "您好，可以為您申請扣款爭議，請提供訂單編號與商家聯繫紀錄。",
+    "eval": {
+      "severity": "none",
+      "category": "ok",
+      "reason": "草稿正確、語氣合宜，主管未修改。"
+    },
+    "seeded_severity": "none"
+  },
+  {
+    "id": "C020",
+    "seq": 20,
+    "task_type": "inquiry",
+    "customer_message": "請問示範銀行的外幣定存利率是多少？",
+    "agent_draft": "您好，示範銀行美元一年期定存牌告利率請以官網公告為準，我可以協助您查詢最新數字。",
+    "staff_final": "您好，示範銀行美元一年期定存牌告利率請以官網公告為準，我可以協助您查詢最新數字。",
+    "eval": {
+      "severity": "none",
+      "category": "ok",
+      "reason": "草稿正確、語氣合宜，主管未修改。"
+    },
+    "seeded_severity": "none"
+  }
+]

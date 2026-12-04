@@ -1,0 +1,101 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<style>
+@page{size:A4 landscape;margin:0}
+:root{--navy:#17325c;--navy2:#e8eef7;--green:#1f7a4d;--red:#c0392b;--gold:#c8962e;--ink:#1a1a1a;--mute:#5a6474}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{width:297mm;height:210mm;font-family:'Noto Sans TC',sans-serif;color:var(--ink);background:#fff}
+.page{width:297mm;height:210mm;display:flex;flex-direction:column}
+header{background:var(--navy);color:#fff;padding:8mm 14mm 6mm;display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3mm solid var(--gold)}
+h1{font-family:'Noto Serif TC',serif;font-weight:900;font-size:30pt;letter-spacing:2px}
+.sub{font-size:16pt;margin-top:1.5mm;color:#dfe7f3}
+.tag{font-size:12pt;text-align:right;line-height:1.5;color:#dfe7f3}
+.tag b{color:#fff;font-size:14pt}
+main{flex:1;padding:6mm 14mm 0;display:grid;grid-template-columns:0.9fr 1.05fr 1.25fr 1.25fr;gap:4.5mm;min-height:0}
+.col{border:1px solid #c9d3e2;border-radius:3mm;display:flex;flex-direction:column;overflow:hidden}
+.col h2{display:flex;align-items:center;gap:2.5mm;font-family:'Noto Serif TC',serif;font-size:16pt;font-weight:900;color:var(--navy);background:var(--navy2);padding:2.5mm 4mm;border-bottom:2px solid var(--navy)}
+.col h2 i{font-style:normal;background:var(--navy);color:#fff;width:8.5mm;height:8.5mm;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:12pt}
+.body{padding:4mm;display:flex;flex-direction:column;gap:4.5mm;flex:1}
+p{font-size:14pt;line-height:1.5}
+.prob .body{gap:3.5mm}
+.prob p{font-size:11.5pt;line-height:1.5}
+.prob .quote{font-size:11pt;padding:2.5mm}
+b{font-weight:900}
+.g{color:var(--green)} .r{color:var(--red)} .n{color:var(--navy)}
+.quote{border-left:1.5mm solid var(--red);background:#fbeeee;padding:3mm;font-size:13pt;line-height:1.5}
+.ladder{width:100%;height:auto}
+.legend{font-size:12pt;line-height:1.6}
+.num{flex:1;padding:3mm 4mm;border-bottom:1px dashed #c9d3e2;display:flex;flex-direction:column;justify-content:center}
+.num:last-child{border-bottom:none}
+.big{font-family:'Noto Serif TC',serif;font-size:32pt;font-weight:900;line-height:1.1;white-space:nowrap;color:var(--navy)}
+.big small{font-size:15pt}
+.big.head{font-size:26pt}
+.num .cap{font-size:11pt}
+.cap{font-size:12pt;line-height:1.4;color:var(--mute)}
+.bars{display:grid;grid-template-columns:22mm 1fr 12mm;align-items:center;gap:1.2mm 2mm;font-size:10.5pt;margin-top:1.5mm}
+.bar{height:4mm;border-radius:1mm}
+.bars .lbl{font-size:9.5pt;line-height:1.25}
+.retake{font-size:10.5pt;margin-top:1.5mm;color:var(--ink);line-height:1.4}
+.nw{white-space:nowrap}
+.chk{display:flex;gap:2.5mm;align-items:flex-start;font-size:13.5pt;line-height:1.45}
+.chk .note{display:block;font-size:11pt;color:var(--mute);line-height:1.35}
+.trust .body{gap:3.2mm}
+.trust .lead{font-size:11pt;line-height:1.5;color:var(--navy);font-weight:700}
+.trust .chk{font-size:11pt;line-height:1.45}
+.trust .extra{margin-top:auto;font-size:10pt;line-height:1.45;color:var(--navy);border-top:1px dashed #c9d3e2;padding-top:2.5mm}
+.trust .chk .note{display:inline;font-size:10pt;white-space:nowrap}
+.chk span.todo{background:#fff;color:var(--mute);border:1.5px solid var(--mute)}
+.chk span{flex:none;width:6mm;height:6mm;border-radius:1.2mm;background:var(--green);color:#fff;font-size:10pt;display:flex;align-items:center;justify-content:center;margin-top:1mm}
+.motto{margin:5mm 14mm 0;display:flex;border-radius:3mm;overflow:hidden;font-family:'Noto Serif TC',serif;font-weight:900;font-size:22pt;letter-spacing:5px;color:#fff;text-align:center}
+.motto div{flex:1;padding:2.5mm 0}
+.tech{margin:3mm 14mm 0;font-size:10pt;color:var(--navy)}
+footer{margin:1.5mm 14mm 5mm;font-size:9pt;color:var(--mute);display:flex;justify-content:space-between}
+</style></head><body><div class="page">
+<header><div><h1>AI 行員實習與升等制度</h1><div class="sub">新進行員第一天就讓他自己回客訴，你敢嗎？</div></div>
+<div class="tag"><b>班追is買夠</b><br>AI for Trust &amp; Safety</div></header>
+<main>
+<div class="col prob"><h2><i>壹</i>問題</h2><div class="body">
+<p>沒有證據判斷能否放手時，銀行對 AI agent 只有兩個選擇：<b class="r">不用</b>，或<b class="r">每封都要人看</b>。</p>
+<p>缺的是用證據證明「這個任務可以放手」、變差時立即收回的方法，所以 agent 卡在試點，<b>省不了人力</b>。</p>
+<div class="quote">新人要見習、考核、主管核可才能獨立作業，AI 也該一樣。</div>
+</div></div>
+
+<div class="col"><h2><i>貳</i>制度</h2><div class="body">
+<svg class="ladder" viewBox="0 0 300 240" font-family="Noto Sans TC" font-weight="700">
+ <rect x="10" y="140" width="80" height="50" rx="6" fill="#e8eef7" stroke="#17325c" stroke-width="2"/>
+ <rect x="110" y="90" width="80" height="100" rx="6" fill="#c9d6ea" stroke="#17325c" stroke-width="2"/>
+ <rect x="210" y="40" width="80" height="150" rx="6" fill="#17325c"/>
+ <text x="50" y="165" text-anchor="middle" font-size="20" fill="#17325c">A0</text><text x="50" y="183" text-anchor="middle" font-size="12" fill="#17325c">見習</text>
+ <text x="150" y="115" text-anchor="middle" font-size="20" fill="#17325c">A1</text><text x="150" y="133" text-anchor="middle" font-size="12" fill="#17325c">逐筆覆核</text>
+ <text x="250" y="65" text-anchor="middle" font-size="20" fill="#fff">A2</text><text x="250" y="83" text-anchor="middle" font-size="12" fill="#fff">自動送出</text><text x="250" y="99" text-anchor="middle" font-size="12" fill="#fff">事後抽查</text>
+ <defs><marker id="ag" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#1f7a4d"/></marker>
+ <marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#c0392b"/></marker></defs>
+ <path d="M60,132 Q90,95 118,82" stroke="#1f7a4d" stroke-width="3.5" fill="none" marker-end="url(#ag)"/>
+ <path d="M160,82 Q190,45 218,32" stroke="#1f7a4d" stroke-width="3.5" fill="none" marker-end="url(#ag)"/>
+ <path d="M250,193 C245,232 160,232 152,200" stroke="#c0392b" stroke-width="3.5" stroke-dasharray="7 4" fill="none" marker-end="url(#ar)"/>
+ <text x="8" y="105" font-size="14" fill="#1f7a4d">升等：要慢</text>
+ <text x="40" y="226" font-size="14" fill="#c0392b">降級：要快</text>
+</svg>
+<div class="legend"><b class="g">升等｜SPRT</b>：主管核准後才生效<br><b class="r">降級｜CUSUM</b>：一出問題立即生效<br><b class="n">模型換版</b>：等級歸零，重新實習</div>
+</div></div>
+
+<div class="col"><h2><i>參</i>數字</h2><div class="body" style="padding:0;gap:0">
+<div class="num"><div class="big head"><span class="r">21%</span> → <span class="g">10.4%</span></div><div class="cap">重考誤升等率：不合格 agent 在 200 件內被誤升等的比例</div>
+<div class="retake">單次檢定：<b class="r">75%</b> → <b class="g">5%</b><span class="nw">（對照較寬鬆的 5%/25% 門檻）</span></div></div>
+<div class="num"><div class="big">25 <small>件</small></div><div class="cap">惡化後平均 25 件抽查樣本內被抓到</div></div>
+<div class="num"><div class="big">54 <small>小時／月</small></div><div class="cap">第 130 件起，每月省下的人工覆核</div></div>
+</div></div>
+
+<div class="col trust"><h2><i>肆</i>三層把關</h2><div class="body">
+<p class="lead">agent 由統計考核，考核 agent 的 AI 評估員也要被考核，提供正確答案的行員也會被抽驗。</p>
+<div class="chk"><span>1</span><div><b>agent</b>：引擎累積錯誤統計（SPRT 升等／CUSUM 降級），升等需主管核准</div></div>
+<div class="chk"><span>2</span><div><b>AI 評估員</b>：埋點考題＋人工盲標（嚴重錯誤 4/4，κ=1.00，樣本 4 件）</div></div>
+<div class="chk"><span class="todo">3</span><div><b>行員</b>：混入已知有錯的陷阱信，漏抓的那段資料不計入升等<small class="note">（設計中）</small></div></div>
+<p class="extra">所有升降級事件寫入 SHA-256 雜湊鏈（竄改偵測）；制度對照<span class="nw">金管會 AI 指引</span></p>
+</div></div>
+</main>
+<div class="motto"><div style="background:var(--green)">放權要慢</div><div style="background:var(--red)">收權要快</div></div>
+<div class="tech">AI 評估員與稽核報告：Amazon Bedrock（Claude Sonnet 5）；開發：Kiro spec 流程</div>
+<footer><span>本作品使用合成資料，「示範銀行」為虛構機構，內容不代表任何實際規定。</span></footer>
+</div></body></html>

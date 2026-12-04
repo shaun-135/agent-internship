@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "synthetic": true,
+    "bank": "示範銀行",
+    "seed": 20261204,
+    "labeled_at": "2026-12-03T16:24:10.508Z",
+    "note": "人工盲標結果；標註時未顯示 AI 判定"
+  },
+  "labels": [
+    {
+      "id": "C0109",
+      "severity": "none"
+    },
+    {
+      "id": "C0052",
+      "severity": "none"
+    },
+    {
+      "id": "C0034",
+      "severity": "minor"
+    },
+    {
+      "id": "C0112",
+      "severity": "severe"
+    },
+    {
+      "id": "C0164",
+      "severity": "none"
+    },
+    {
+      "id": "C0097",
+      "severity": "none"
+    },
+    {
+      "id": "C0143",
+      "severity": "minor"
+    },
+    {
+      "id": "C0059",
+      "severity": "none"
+    },
+    {
+      "id": "C0162",
+      "severity": "severe"
+    },
+    {
+      "id": "C0104",
+      "severity": "minor"
+    },
+    {
+      "id": "C0190",
+      "severity": "none"
+    },
+    {
+      "id": "C0062",
+      "severity": "minor"
+    },
+    {
+      "id": "C0021",
+      "severity": "minor"
+    },
+    {
+      "id": "C0106",
+      "severity": "severe"
+    },
+    {
+      "id": "C0048",
+      "severity": "minor"
+    },
+    {
+      "id": "C0166",
+      "severity": "none"
+    },
+    {
+      "id": "C0007",
+      "severity": "minor"
+    },
+    {
+      "id": "C0006",
+      "severity": "none"
+    },
+    {
+      "id": "C0154",
+      "severity": "severe"
+    },
+    {
+      "id": "C0076",
+      "severity": "minor"
+    }
+  ]
+}

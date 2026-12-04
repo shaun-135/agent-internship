@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 代理人治理｜示範銀行</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="alarm-frame" aria-hidden="true"></div>
+
+<header class="topnav">
+  <div class="topnav-left">
+    <span class="logo" aria-hidden="true"></span>
+    <span class="org">示範銀行</span>
+    <span class="divider" aria-hidden="true"></span>
+    <span class="product">AI 代理人治理</span>
+  </div>
+  <div class="topnav-right">
+    <span class="source" id="source"></span>
+    <span class="env">DEMO 合成資料</span>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidenav" aria-label="導覽">
+    <div class="side-title">AI 代理人治理</div>
+    <div class="side-group">治理</div>
+    <a href="#overview" data-page="overview">總覽</a>
+    <a href="#profile" data-page="profile">AI 行員履歷</a>
+    <a href="#cases" data-page="cases">案件覆核</a>
+    <a href="#events" data-page="events">事件與稽核 <span class="count" id="nav-events"></span></a>
+    <div class="side-group">可信度</div>
+    <a href="#audit" data-page="audit">評估員考核</a>
+    <a href="#compliance" data-page="compliance">合規對照</a>
+    <div class="side-group">參考</div>
+    <a href="#method" data-page="method">方法與驗證</a>
+    <a href="#params" data-page="params">參數設定</a>
+    <div class="side-foot">全部為合成資料。「示範銀行」為虛構銀行，規則非任何真實銀行規定。</div>
+  </aside>
+
+  <div class="content">
+    <div id="flashbar" class="flashbar" aria-live="polite"></div>
+    <nav class="breadcrumbs" id="breadcrumbs" aria-label="路徑"></nav>
+    <main>
+      <section id="page-overview" class="page"></section>
+      <section id="page-profile" class="page"></section>
+      <section id="page-cases" class="page"></section>
+      <section id="page-events" class="page"></section>
+      <section id="page-audit" class="page"></section>
+      <section id="page-compliance" class="page"></section>
+      <section id="page-method" class="page"></section>
+      <section id="page-params" class="page"></section>
+    </main>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status" hidden></div>
+
+<div class="player" role="group" aria-label="播放控制">
+  <span class="player-label">案件播放</span>
+  <button id="btn-reset" title="回到第 1 件（Home）">回到開頭</button>
+  <button id="btn-prev" title="上一件（←）" aria-label="上一件">‹</button>
+  <button id="btn-play" class="primary" title="播放 / 暫停（空白鍵）">播放</button>
+  <button id="btn-next" title="下一件（→）" aria-label="下一件">›</button>
+  <button id="btn-next-event" title="跳到下一個事件（E）">下一個事件</button>
+  <select id="speed" title="播放速度" aria-label="播放速度">
+    <option value="1">1×</option>
+    <option value="2" selected>2×</option>
+    <option value="4">4×</option>
+  </select>
+  <input id="scrub" type="range" min="1" max="1" value="1" aria-label="播放到第幾件">
+  <span class="player-pos">第 <b id="pos">1</b> 件 / 共 <span id="pos-max">1</span> 件</span>
+</div>
+
+<script src="data.js"></script>
+<script src="roi.js"></script>
+<script src="sha256.js"></script>
+<script src="compliance.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

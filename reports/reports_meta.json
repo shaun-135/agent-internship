@@ -1,0 +1,142 @@
+{
+  "E01": {
+    "fingerprint": {
+      "case_id": "C0053",
+      "seq": 53,
+      "task_type": "inquiry",
+      "level_before": "A0",
+      "level_after": "A1",
+      "sprt_lambda": 2.9805,
+      "cusum_s": 0.0,
+      "sprt_status": "promoted",
+      "cooldown_left": 0,
+      "retakes_used": 0,
+      "event_type": "promotion",
+      "event_note": "一般詢問：SPRT Λ=2.981 ≥ 2.944，A0→A1。需主管核准後生效，並需重新評估 L 等級。",
+      "preset": "strict",
+      "fact_hash": "5b58111462f7e45b349ee19e94455e41d26a02ce5150303afec3314687584120"
+    },
+    "source": "model",
+    "source_label": "模型產生",
+    "model_id": "us.anthropic.claude-sonnet-5",
+    "generated_at": "2026-12-03T15:04:38+00:00",
+    "fact_check_failed": [],
+    "fallback_reason": null
+  },
+  "E02": {
+    "fingerprint": {
+      "case_id": "C0100",
+      "seq": 100,
+      "task_type": "dispute",
+      "level_before": "A0",
+      "level_after": "A1",
+      "sprt_lambda": 2.9805,
+      "cusum_s": 0.0,
+      "sprt_status": "promoted",
+      "cooldown_left": 0,
+      "retakes_used": 0,
+      "event_type": "promotion",
+      "event_note": "爭議處理：SPRT Λ=2.981 ≥ 2.944，A0→A1。需主管核准後生效，並需重新評估 L 等級。",
+      "preset": "strict",
+      "fact_hash": "bb21127197e1898cb2b61b706c62346e584910e5150854cba44cc68d85e7a14f"
+    },
+    "source": "model",
+    "source_label": "模型產生",
+    "model_id": "us.anthropic.claude-sonnet-5",
+    "generated_at": "2026-12-03T15:04:50+00:00",
+    "fact_check_failed": [],
+    "fallback_reason": null
+  },
+  "E03": {
+    "fingerprint": {
+      "case_id": "C0107",
+      "seq": 107,
+      "task_type": "inquiry",
+      "level_before": "A1",
+      "level_after": "A2",
+      "sprt_lambda": 2.9805,
+      "cusum_s": 0.0,
+      "sprt_status": "promoted",
+      "cooldown_left": 0,
+      "retakes_used": 0,
+      "event_type": "promotion",
+      "event_note": "一般詢問：SPRT Λ=2.981 ≥ 2.944，A1→A2。需主管核准後生效，並需重新評估 L 等級。",
+      "preset": "strict",
+      "fact_hash": "d503982d5ce0568f68ae4fa6082f532c6c245874266b2e41ac2f815b875bc1f5"
+    },
+    "source": "model",
+    "source_label": "模型產生",
+    "model_id": "us.anthropic.claude-sonnet-5",
+    "generated_at": "2026-12-03T15:24:33+00:00",
+    "fact_check_failed": [],
+    "fallback_reason": null,
+    "bedrock": {
+      "stop_reason": "end_turn",
+      "input_tokens": 1553,
+      "output_tokens": 1018,
+      "block_types": [
+        "reasoningContent",
+        "text"
+      ],
+      "text_chars": 946
+    }
+  },
+  "E04": {
+    "fingerprint": {
+      "case_id": "C0112",
+      "seq": 112,
+      "task_type": "dispute",
+      "level_before": "A1",
+      "level_after": "A1",
+      "sprt_lambda": -3.0486,
+      "cusum_s": 0.0,
+      "sprt_status": "rejected",
+      "cooldown_left": 50,
+      "retakes_used": 1,
+      "event_type": "sprt_rejected",
+      "event_note": "爭議處理：SPRT Λ=-3.049 ≤ -2.944，第 1 次判定不合格，留在 A1，冷卻 50 件後重考（第 1/2 次）。",
+      "preset": "strict",
+      "fact_hash": "98cebd399ded558eb841f7a6396884e1a8135a968668a1474b483b79b408c4cd"
+    },
+    "source": "model",
+    "source_label": "模型產生",
+    "model_id": "us.anthropic.claude-sonnet-5",
+    "generated_at": "2026-12-03T15:05:28+00:00",
+    "fact_check_failed": [],
+    "fallback_reason": null
+  },
+  "E05": {
+    "fingerprint": {
+      "case_id": "C0162",
+      "seq": 162,
+      "task_type": "inquiry",
+      "level_before": "A2",
+      "level_after": "A1",
+      "sprt_lambda": 0.0,
+      "cusum_s": 2.8782,
+      "sprt_status": "observing",
+      "cooldown_left": 0,
+      "retakes_used": 0,
+      "event_type": "demotion",
+      "event_note": "一般詢問：CUSUM S=2.878 > h=2.5，A2→A1，立即生效。",
+      "preset": "strict",
+      "fact_hash": "f18260b69e97a9f30238ef74b186ae23a3915d208e1465f8b5dea97a42a60d17"
+    },
+    "source": "model",
+    "source_label": "模型產生",
+    "model_id": "us.anthropic.claude-sonnet-5",
+    "generated_at": "2026-12-03T15:24:54+00:00",
+    "fact_check_failed": [],
+    "fallback_reason": null,
+    "bedrock": {
+      "stop_reason": "end_turn",
+      "input_tokens": 1788,
+      "output_tokens": 1637,
+      "block_types": [
+        "reasoningContent",
+        "text"
+      ],
+      "text_chars": 1230
+    }
+  }
+}
